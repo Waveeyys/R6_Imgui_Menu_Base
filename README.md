@@ -54,10 +54,18 @@ cmake --build build --config Release
 ![Menu](screenshots/Menu.png)
 
 ### Visuals — Players
-![Players](screenshots/visuals-players.png)
+![Players](screenshots/Visuals_Players_tab.png)
+### Visuals — Objects
+![Players](screenshots/Objects.png)
 
 ### Aimbot + FOV Circle
-![Aimbot](screenshots/aimbot.png)
+![Aimbot](screenshots/Aimbot_tab.png)
+
+### Misc
+![Miscellaneous](screenshots/Misc_tab.png)
+
+### FreeCamera
+![FreeCamera](screenshots/FreeCamera_Tab.png)
 
 ### Settings & Themes
-![Settings](screenshots/settings-themes.png)
+![Settings](screenshots/Settings_Tab.png)
