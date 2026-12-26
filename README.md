@@ -88,29 +88,25 @@ Configs are saved next to the executable as `<name>.config` using a 4-byte magic
 ![Menu](screenshots/menu.png)
 
 ### Visuals — Players
-![Players](screenshots/visuals_players.png)
+![Players](screenshots/Visuals_Players_tab.png)
 
 ### Visuals — Objects
-![Objects](screenshots/visuals_objects.png)
+![Objects](screenshots/Visuals_Objects_tab.png)
 
 ### Aimbot + FOV Circle
-![Aimbot](screenshots/aimbot.png)
+![Aimbot](screenshots/Aimbot_tab.png)
 
 ### Misc
-![Miscellaneous](screenshots/misc.png)
+![Miscellaneous](screenshots/Misc_tab.png)
 
 ### Free Camera
-![Free Camera](screenshots/free_camera.png)
+![Free Camera](screenshots/FreeCamera_Tab.png)
 
 ### Settings & Themes
-![Settings](screenshots/settings.png)
+![Settings](screenshots/Settings_Tab.png)
 
 ## Credits
 
 - **Wavey** (`W4vers`) — design, UI base
 - [Dear ImGui](https://github.com/ocornut/imgui) by Omar Cornut
-
-## License
-
-MIT License
 ```
