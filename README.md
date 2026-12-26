@@ -85,7 +85,7 @@ Configs are saved next to the executable as `<name>.config` using a 4-byte magic
 ## Screenshots
 
 ### Menu
-![Menu](screenshots/menu.png)
+![Menu](screenshots/Menu.png)
 
 ### Visuals — Players
 ![Players](screenshots/Visuals_Players_tab.png)
@@ -109,4 +109,3 @@ Configs are saved next to the executable as `<name>.config` using a 4-byte magic
 
 - **Wavey** (`W4vers`) — design, UI base
 - [Dear ImGui](https://github.com/ocornut/imgui) by Omar Cornut
-```
