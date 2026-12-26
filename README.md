@@ -46,3 +46,18 @@ A modern, animated Dear ImGui overlay UI framework built with Win32 + DirectX 11
 ```powershell
 cmake -S . -B build
 cmake --build build --config Release
+```
+
+## Screenshots
+
+### Menu
+![Menu](screenshots/Menu.png)
+
+### Visuals — Players
+![Players](screenshots/visuals-players.png)
+
+### Aimbot + FOV Circle
+![Aimbot](screenshots/aimbot.png)
+
+### Settings & Themes
+![Settings](screenshots/settings-themes.png)
