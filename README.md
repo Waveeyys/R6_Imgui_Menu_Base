@@ -48,24 +48,69 @@ cmake -S . -B build
 cmake --build build --config Release
 ```
 
+## Discord
+
+https://discord.gg/qUm2SvMqRz
+
+## Project Structure
+
+```text
+.
+├── CMakeLists.txt
+├── README.md
+├── LICENSE
+├── .gitignore
+├── screenshots/
+│   ├── menu.png
+│   ├── visuals_players.png
+│   ├── visuals_objects.png
+│   ├── aimbot.png
+│   ├── misc.png
+│   ├── free_camera.png
+│   └── settings.png
+└── src/
+    ├── main.cpp      # DX11 transparent overlay, window management, hotkeys
+    ├── menu.cpp      # Custom UI, themes, animations, config system, FOV circle
+    └── menu.h        # Menu / watermark / FOV / streamproof declarations
+```
+
+## Configuration
+
+Configs are saved next to the executable as `<name>.config` using a 4-byte magic header (`R6CF`) followed by XOR-obfuscated key/value pairs.
+
+- Create new configs in **Settings → Configuration → Create Config**
+- Share `.config` files with others
+- Set a default config via **Set Selected as Default**
+
 ## Screenshots
 
 ### Menu
-![Menu](screenshots/Menu.png)
+![Menu](screenshots/menu.png)
 
 ### Visuals — Players
-![Players](screenshots/Visuals_Players_tab.png)
+![Players](screenshots/visuals_players.png)
+
 ### Visuals — Objects
-![Players](screenshots/Visuals_Objects_tab.png)
+![Objects](screenshots/visuals_objects.png)
 
 ### Aimbot + FOV Circle
-![Aimbot](screenshots/Aimbot_tab.png)
+![Aimbot](screenshots/aimbot.png)
 
 ### Misc
-![Miscellaneous](screenshots/Misc_tab.png)
+![Miscellaneous](screenshots/misc.png)
 
-### FreeCamera
-![FreeCamera](screenshots/FreeCamera_Tab.png)
+### Free Camera
+![Free Camera](screenshots/free_camera.png)
 
 ### Settings & Themes
-![Settings](screenshots/Settings_Tab.png)
+![Settings](screenshots/settings.png)
+
+## Credits
+
+- **Wavey** (`W4vers`) — design, UI base
+- [Dear ImGui](https://github.com/ocornut/imgui) by Omar Cornut
+
+## License
+
+MIT License
+```
