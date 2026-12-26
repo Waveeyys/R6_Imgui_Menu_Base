@@ -56,7 +56,7 @@ cmake --build build --config Release
 ### Visuals — Players
 ![Players](screenshots/Visuals_Players_tab.png)
 ### Visuals — Objects
-![Players](screenshots/Objects.png)
+![Players](screenshots/Visuals_Objects_tab.png)
 
 ### Aimbot + FOV Circle
 ![Aimbot](screenshots/Aimbot_tab.png)
