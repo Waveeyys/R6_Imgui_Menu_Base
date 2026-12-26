@@ -31,8 +31,6 @@ A modern, animated Dear ImGui overlay UI framework built with Win32 + DirectX 11
 - **Watermark** showing `WAVEY // OVERLAY | W4vers | HH:MM:SS`
 - **Hotkeys:**
   - `F4` — show / hide menu
-  - `F5` — attach / detach overlay to Notepad
-  - `F6` — toggle click-through
   - `END` — exit
 
 ## Requirements
